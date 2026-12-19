@@ -55,7 +55,7 @@ const OurTeam = ({
                         late February.
                     </h3>
                     <img
-                        src="/images/team/execs2.jpeg"
+                        src="/images/team/exec3.JPG"
                         alt="MAIS execs"
                         width={1080}
                     />

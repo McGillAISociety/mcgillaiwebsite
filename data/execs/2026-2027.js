@@ -124,6 +124,14 @@ export default [
         linkedin: 'https://www.linkedin.com/in/sam-knowlton-8b0b01382/',
     },
 
+    {
+        photo: path('daniela'),
+        name: 'Daniela Rodriguez',
+        position: 'Podcast Producer',
+        bio: 'Daniela is a French exchange student at McGill from UCL, where she studies neuroscience, physics and mathematics. She is passionate about biotech and its potential to transform healthcare. Outside of academics, she loves playing squash!',
+        linkedin: '', //insert linkedin
+    },
+
     // {
     //     photo: path(''),
     //     name: '',

@@ -40,14 +40,30 @@ const sections = [
         title: 'MAIS 202 Bootcamp',
         folder: 'mais202bootcamp',
 
-        cover: '4guys_reddit',
+        cover: '2026_mais202_1',
 
         photos: [
+            '2026_mais202_2',
+            '4guys_reddit',
             'marsrover',
             'speechimpactanalyzer',
         ],
     },
 
+    {
+        title: 'Bell Networking Event 2026',
+        folder: 'socialevents/bell_event_2026',
+
+        cover: 'bell1',
+
+        photos: [
+            'bell2',
+            'bell3',
+            'bell4',
+            'bell5',
+        ],
+    },
+    
     // {
     //     title: 'Social Events',
     //     folder: 'socialevents',
