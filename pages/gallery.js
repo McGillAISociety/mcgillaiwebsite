@@ -40,10 +40,14 @@ const sections = [
         title: 'MAIS 202 Bootcamp',
         folder: 'mais202bootcamp',
 
-        cover: '2026_mais202_1',
+        cover: '2026_mais202_5',
 
         photos: [
+            '2026_mais202_6',
+            '2026_mais202_4',
+            '2026_mais202_3',
             '2026_mais202_2',
+            '2026_mais202_1',
             '4guys_reddit',
             'marsrover',
             'speechimpactanalyzer',
