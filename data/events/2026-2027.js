@@ -9,7 +9,7 @@ export default [
         photo: path('bootcamp26'),
         name: 'MAIS 202',
         datetime: 'January - April 2027',
-        location: 'Leacock 14',
+        location: 'Contact us for more information',
         description: "Kickstart your AI journey with MAIS 202, our fast introductory course to Machine Learning! Whether you're a beginner or looking to deepen your core understanding of ML, this course is designed to equip you with the foundational knowledge and skills. Join us for an engaging semester filled with workshops, hands-on project, interactive lectures, and collaborative learning. Don't miss this opportunity to explore the exciting world of AI and connect with fellow enthusiasts!",
         link: 'https://mcgillai.com/mais-202',
         // update: 'Applications for Fall 2025 are closed and lectures have started. Stay tuned for Winter 2026 applications in January!',
@@ -18,15 +18,15 @@ export default [
     {
         photo: path('maishacks26'),
         name: 'MAIS Hacks 2026',
-        datetime: 'TBD',
-        location: 'Trottier Mezzanine',
+        datetime: 'Sunday, February 21st 2027',
+        location: 'Contact us for more information',
         description: "One of Canada’s largest AI Hackathons is back! Join us for a weekend of collaboration, networking, workshops and activities for coders of all levels! Great ideas are created by bringing together people from different perspectives. At MAIS Hacks, researchers, companies and students will work together to understand, collaborate, and innovate new solutions in the field of artificial intelligence.\nCome collaborate and make something extraordinary in 48 hours!",
         // update: 'Applications are OPEN!',
     },
     {
         photo: path('learnathon26'),
         name: 'Learnathon 2027',
-        datetime: 'TBD',
+        datetime: '15 January',
         location: 'Mila - Quebec AI Institute',
         description: "Join some of the most curious students and acclaimed AI researchers in Montreal for an all-day conference! The McGill AI Society has organized a series of talks and events open to interested, curious, and ambitious students ranging from high school to the graduate level. Come learn about AI and meet other like-minded students!",
 
